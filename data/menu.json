@@ -1,0 +1,14 @@
+[
+  {"id": 1, "name": "Veg Biryani", "category": "Main", "price": 80, "prep_time": 10, "calories": 450, "popular": true, "quick_prep": false, "veg": true, "description": "Aromatic basmati with spiced vegetables"},
+  {"id": 2, "name": "Paneer Wrap", "category": "Snack", "price": 60, "prep_time": 5, "calories": 320, "popular": true, "quick_prep": true, "veg": true, "description": "Grilled paneer in whole wheat wrap"},
+  {"id": 3, "name": "Chicken Sandwich", "category": "Snack", "price": 70, "prep_time": 5, "calories": 380, "popular": true, "quick_prep": true, "veg": false, "description": "Grilled chicken with fresh veggies"},
+  {"id": 4, "name": "Dal Rice", "category": "Main", "price": 60, "prep_time": 8, "calories": 400, "popular": false, "quick_prep": true, "veg": true, "description": "Comfort dal with steamed rice"},
+  {"id": 5, "name": "Masala Dosa", "category": "Breakfast", "price": 50, "prep_time": 7, "calories": 350, "popular": true, "quick_prep": false, "veg": true, "description": "Crispy dosa with potato filling"},
+  {"id": 6, "name": "Pasta Arrabbiata", "category": "Main", "price": 90, "prep_time": 12, "calories": 420, "popular": false, "quick_prep": false, "veg": true, "description": "Spicy tomato pasta"},
+  {"id": 7, "name": "Cold Coffee", "category": "Beverage", "price": 40, "prep_time": 2, "calories": 180, "popular": true, "quick_prep": true, "veg": true, "description": "Chilled blended coffee"},
+  {"id": 8, "name": "Fruit Salad", "category": "Snack", "price": 45, "prep_time": 3, "calories": 150, "popular": false, "quick_prep": true, "veg": true, "description": "Fresh seasonal fruits"},
+  {"id": 9, "name": "Egg Fried Rice", "category": "Main", "price": 70, "prep_time": 8, "calories": 430, "popular": true, "quick_prep": false, "veg": false, "description": "Wok-tossed rice with eggs"},
+  {"id": 10, "name": "Samosa (2pc)", "category": "Snack", "price": 25, "prep_time": 2, "calories": 200, "popular": true, "quick_prep": true, "veg": true, "description": "Crispy fried pastry with potato filling"},
+  {"id": 11, "name": "Green Tea", "category": "Beverage", "price": 20, "prep_time": 2, "calories": 5, "popular": false, "quick_prep": true, "veg": true, "description": "Refreshing herbal green tea"},
+  {"id": 12, "name": "Chole Bhature", "category": "Main", "price": 75, "prep_time": 10, "calories": 550, "popular": true, "quick_prep": false, "veg": true, "description": "Spiced chickpeas with fluffy bhature"}
+]
